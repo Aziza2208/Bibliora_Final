@@ -12,12 +12,16 @@
 
 ## Team
 
-| Student | Responsible for |
-|---|---|
-| _Name Surname (ID)_ | _fill in: e.g. F1, F2, F5, F9, F10, F11_ |
-| _Name Surname (ID)_ | _fill in: e.g. F3, F4, F6, F7, F8, F12_ |
+| Student | Requirements | Main files |
+|---|---|---|
+| Zhuman Aziza (ID 41117) | F1 components, F2 useState, F5 routing, F9 performance, F10 compound component, F11 responsive layout | `App.jsx`, `components/` (Header, Hero, GenreShelf, Catalog, BookCard, SearchBar, Filters, Toast, Breadcrumbs, CoverViewer), `pages/` Home, Books, BookDetails, Favorites, NotFound, `styles.css` |
+| Sarsenbai Ainur (ID 40434) | F3 useEffect, F4 Context, F6 forms, F7 REST API, F8 custom hooks, F12 accessibility | `context/`, `hooks/`, `services/api.js`, `server/`, `pages/` Cart, Checkout, Auth, Account, OrderTracking, `utils/` |
 
-Repository: _link_ · Pull request: _link_ · Live demo: _link, or "local run, see below"_
+Tests: each student wrote and maintains the tests for their own parts. Documentation: Aziza — README and presentation; Ainur — report.
+
+- **Repository:** https://github.com/Aziza2208/Bibliora_Final
+- **Pull request:** _added after the first feature branch is merged_
+- **Live demo:** _added after deployment_
 
 ## Run locally
 
