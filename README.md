@@ -23,6 +23,11 @@ Tests: each student wrote and maintains the tests for their own parts. Documenta
 - **Pull requests:** [#1 Add newest-first sort](https://github.com/Aziza2208/Bibliora_Final/pull/1), [#2 Show publication year on book cards](https://github.com/Aziza2208/Bibliora_Final/pull/2), [#3 Add tests for custom hooks](https://github.com/Aziza2208/Bibliora_Final/pull/3)
 - **Live demo:** _added after deployment_
 
+## Documents
+
+- [Project report (PDF)](docs/Bibliora_Report.pdf)
+- [Defense presentation (PDF)](docs/Bibliora_Presentation.pdf)
+
 ## Run locally
 
 Requires **Node.js 22.12+** and npm.
@@ -143,6 +148,6 @@ Production build (`npm start`) in Google Chrome 158, Lighthouse 13.8, axe-core 4
 - **Book descriptions and back-cover texts**: original summaries written for this project.
 - **Hero and sale images**: crops of an AI-generated concept image (`docs/approved-concept.jpg`).
 - **Genre bookcase**: drawn with CSS and inline SVG for this project (spines, emblems, plant, book stack).
-- **Ornament pattern** (`public/images/ornament.jpg`): supplied by the team; confirm its source and licence before publishing, or remove it.
+- **Ornament pattern** (`public/images/ornament.svg`): drawn by the team as an SVG, so no third-party image or licence is involved.
 - **Icons**: simple inline SVG drawn for this project.
 - **AI assistance**: ChatGPT and Claude helped with architecture, code, covers, tests and documentation. Every part has been reviewed by the team, and each student can explain their own code.
