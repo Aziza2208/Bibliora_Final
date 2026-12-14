@@ -6,7 +6,14 @@ export const genres = [
   'Psychology',
   'Self-Development',
 ];
-export const sortOptions = ['default', 'price-low', 'price-high', 'title-az', 'title-za'];
+export const sortOptions = [
+  'default',
+  'year-new',
+  'price-low',
+  'price-high',
+  'title-az',
+  'title-za',
+];
 
 export function filterBooks(books, genre = 'All Books', search = '', sort = 'default') {
   const term = search.trim().toLowerCase();
@@ -15,6 +22,7 @@ export function filterBooks(books, genre = 'All Books', search = '', sort = 'def
       (genre === 'All Books' || b.category === genre) &&
       `${b.title} ${b.author}`.toLowerCase().includes(term)
   );
+  if (sort === 'year-new') result.sort((a, b) => Number(b.year) - Number(a.year));
   if (sort === 'price-low') result.sort((a, b) => a.price - b.price);
   if (sort === 'price-high') result.sort((a, b) => b.price - a.price);
   if (sort === 'title-az') result.sort((a, b) => a.title.localeCompare(b.title));

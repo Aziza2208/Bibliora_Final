@@ -24,6 +24,13 @@ describe('catalog utilities', () => {
     expect(filterBooks(items, 'All Books', '', 'price-high').map((b) => b.id)).toEqual(['2', '1']);
     expect(items[0].id).toBe('1');
   });
+  it('sorts newest books first', () => {
+    const dated = [
+      { ...items[0], year: '1813' },
+      { ...items[1], year: '1937' },
+    ];
+    expect(filterBooks(dated, 'All Books', '', 'year-new').map((b) => b.id)).toEqual(['2', '1']);
+  });
   it('validates all required checkout fields', () => {
     expect(
       Object.keys(validateCheckout({ name: '', email: 'bad', phone: '1', city: '', address: '' }))
