@@ -21,7 +21,7 @@ Tests: each student wrote and maintains the tests for their own parts. Documenta
 
 - **Repository:** https://github.com/Aziza2208/Bibliora_Final
 - **Pull requests:** [#1 Add newest-first sort](https://github.com/Aziza2208/Bibliora_Final/pull/1), [#2 Show publication year on book cards](https://github.com/Aziza2208/Bibliora_Final/pull/2), [#3 Add tests for custom hooks](https://github.com/Aziza2208/Bibliora_Final/pull/3)
-- **Live demo:** _added after deployment_
+- **Demo:** not deployed; run locally with `npm install` and `npm start` (see "Run locally" below).
 
 ## Documents
 
