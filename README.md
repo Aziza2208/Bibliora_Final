@@ -20,7 +20,7 @@
 Tests: each student wrote and maintains the tests for their own parts. Documentation: Aziza — README and presentation; Ainur — report.
 
 - **Repository:** https://github.com/Aziza2208/Bibliora_Final
-- **Pull request:** _added after the first feature branch is merged_
+- **Pull requests:** [#1 Add newest-first sort](https://github.com/Aziza2208/Bibliora_Final/pull/1), [#2 Show publication year on book cards](https://github.com/Aziza2208/Bibliora_Final/pull/2)
 - **Live demo:** _added after deployment_
 
 ## Run locally
