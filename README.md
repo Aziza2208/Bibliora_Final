@@ -110,10 +110,10 @@ Every request has loading, error (with "Try again") and empty states in the UI.
 
 ## Tests
 
-21 tests, all run with `npm test`:
+29 tests, all run with `npm test`:
 
-- **7 unit** — filtering, sorting, checkout validation, totals, delivery stages at exactly 2 h and 10 h, account validation, salted password hash
-- **6 component** — genre shelf, book card, empty / loading / error states, breadcrumbs, catalog opened from a URL filter
+- **14 unit** — filtering, sorting (price, newest first), checkout validation, totals, delivery stages at exactly 2 h and 10 h, account validation, salted password hash, `useLocalStorage` and `useDebounce` hooks
+- **7 component** — genre shelf, book card (with year), empty / loading / error states, breadcrumbs, catalog opened from a URL filter
 - **8 user interaction** — clicking a genre and searching, favourite + add to bag, checkout validation and order, front/back cover, "Show all" moves focus, toast with "View bag", wrong vs. correct password
 
 ## Accessibility and browser check (13 Dec 2026)
