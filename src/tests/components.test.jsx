@@ -31,6 +31,14 @@ it('renders book cover alt, details and price', () => {
     '/books/1'
   );
 });
+it('shows the publication year next to the author when it is known', () => {
+  render(
+    <MemoryRouter>
+      <BookCard book={{ ...book, year: '1813' }} />
+    </MemoryRouter>
+  );
+  expect(screen.getByText('· 1813')).toBeInTheDocument();
+});
 it('renders an empty result message', () => {
   render(<EmptyState />);
   expect(screen.getByText('No books found')).toBeInTheDocument();
