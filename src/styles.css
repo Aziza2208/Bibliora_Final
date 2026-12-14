@@ -1229,7 +1229,7 @@ input::placeholder {
 }
 .ornament-divider {
   height: 28px;
-  background: #e4d9b6 url('/images/ornament.svg') repeat-x center / auto 100%;
+  background: #e4d9b6 url('/images/ornament.jpg') repeat-x center / auto 100%;
   border-block: 1px solid #84936c;
 }
 :root[data-theme='dark'] .ornament-divider {
