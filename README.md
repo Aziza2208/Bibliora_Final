@@ -148,6 +148,5 @@ Production build (`npm start`) in Google Chrome 158, Lighthouse 13.8, axe-core 4
 - **Book descriptions and back-cover texts**: original summaries written for this project.
 - **Hero and sale images**: crops of an AI-generated concept image (`docs/approved-concept.jpg`).
 - **Genre bookcase**: drawn with CSS and inline SVG for this project (spines, emblems, plant, book stack).
-- **Ornament pattern** (`public/images/ornament.jpg`): taken from Pinterest; the original author and licence are not known. Used here only for this university project, not for commercial use.
 - **Icons**: simple inline SVG drawn for this project.
 - **AI assistance**: ChatGPT and Claude helped with architecture, code, covers, tests and documentation. Every part has been reviewed by the team, and each student can explain their own code.
