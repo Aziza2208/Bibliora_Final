@@ -27,7 +27,10 @@ function BookCard({ book, isFavorite = false, onFavorite, onAdd }) {
         <h3>
           <Link to={`/books/${book.id}`}>{book.title}</Link>
         </h3>
-        <p>{book.author}</p>
+        <p>
+          {book.author}
+          {book.year && <span className="book-year"> · {book.year}</span>}
+        </p>
         <div className="book-bottom">
           <div className="price-stack">
             {book.oldPrice && <del>{money(book.oldPrice)}</del>}
