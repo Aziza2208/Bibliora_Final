@@ -124,6 +124,7 @@ Production build (`npm start`) in Google Chrome 158, Lighthouse 13.8, axe-core 4
 - **Re-checked by Aziza on 14 Dec 2026** in Chrome DevTools (Lighthouse, Desktop, Accessibility): 100 on `/`, `/books` and `/books/7`.
 - **axe-core: 0 violations** in 9 signed-in states Lighthouse cannot reach (full bag, checkout form with an error, order tracking, account, favourites, back cover with toast, dark theme).
 - **Keyboard only**: skip link → genre spine → Add → bag → create account → delivery form (payment chosen with arrow keys) → place order → tracking → theme switch with Space. Focus ring visible on all 52 focus stops.
+- **Keyboard re-check by Aziza on 14 Dec 2026** (Tab, Enter, Space, arrow keys, no mouse): skip link, menu, genre shelf, add to bag, bag, checkout and theme switch all work, and the focus ring stays visible.
 - **Widths 360 / 768 / 1280 px**: no horizontal scroll on any of the 11 routes.
 - **Console**: no errors during the full walkthrough.
 
