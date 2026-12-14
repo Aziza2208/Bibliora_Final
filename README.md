@@ -121,6 +121,7 @@ Every request has loading, error (with "Try again") and empty states in the UI.
 Production build (`npm start`) in Google Chrome 158, Lighthouse 13.8, axe-core 4.14:
 
 - **Lighthouse Accessibility 100** (desktop and mobile) on all 10 pages: `/`, `/books`, `/books/12`, `/favorites`, `/cart`, `/checkout`, `/tracking`, `/login`, `/register` and the 404 page. Best practices 100; performance 87–100.
+- **Re-checked by Aziza on 14 Dec 2026** in Chrome DevTools (Lighthouse, Desktop, Accessibility): 100 on `/`, `/books` and `/books/7`.
 - **axe-core: 0 violations** in 9 signed-in states Lighthouse cannot reach (full bag, checkout form with an error, order tracking, account, favourites, back cover with toast, dark theme).
 - **Keyboard only**: skip link → genre spine → Add → bag → create account → delivery form (payment chosen with arrow keys) → place order → tracking → theme switch with Space. Focus ring visible on all 52 focus stops.
 - **Widths 360 / 768 / 1280 px**: no horizontal scroll on any of the 11 routes.
